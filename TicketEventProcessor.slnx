@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TicketEventProcessor/TicketEventProcessor.csproj" />
+  </Folder>
+</Solution>
