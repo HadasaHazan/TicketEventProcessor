@@ -77,4 +77,9 @@ Returns `ticketId`, `customerId`, `subject`, `status`, `updatedAt`, or `404`.
 src/TicketEventProcessor/        API: Program.cs (endpoints), Data/ (EF Core), Tickets/ (DTOs, validation, service)
 tests/TicketEventProcessor.Tests/ xUnit integration tests (idempotency, concurrency, validation)
 ANSWERS.md                        Part A answers
+USAGE_AI.md                       How AI tools were used, including the prompts
 ```
+
+## AI usage
+
+This project was built with the help of an AI coding assistant. [USAGE_AI.md](USAGE_AI.md) describes how it was used and includes the prompts.
