@@ -12,6 +12,8 @@ dotnet run --project src/TicketEventProcessor
 
 The API listens on `http://localhost:5135`. The SQLite database (`tickets.db`) is created on first start in the working directory. Change its location with `ConnectionStrings:Tickets` in [appsettings.json](src/TicketEventProcessor/appsettings.json). Sample requests are in [TicketEventProcessor.http](src/TicketEventProcessor/TicketEventProcessor.http).
 
+To try the API in the browser, open **http://localhost:5135/swagger** (or just `http://localhost:5135/`, which redirects there). Swagger UI is only available in the Development environment, and its assets load from a CDN. The raw OpenAPI document is at `/openapi/v1.json`.
+
 ## Run the tests
 
 ```bash
