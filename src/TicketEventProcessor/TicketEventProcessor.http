@@ -1,6 +1,40 @@
-@TicketEventProcessor_HostAddress = http://localhost:5135
+@host = http://localhost:5135
 
-GET {{TicketEventProcessor_HostAddress}}/weatherforecast/
+### Create a ticket
+POST {{host}}/api/ticket-events
+Content-Type: application/json
+
+{
+  "eventId": "evt-1001",
+  "ticketId": "T-501",
+  "customerId": "C-100",
+  "type": "Created",
+  "status": "Open",
+  "subject": "Customer cannot log in"
+}
+
+### Change status
+POST {{host}}/api/ticket-events
+Content-Type: application/json
+
+{
+  "eventId": "evt-1002",
+  "ticketId": "T-501",
+  "type": "StatusChanged",
+  "status": "InProgress"
+}
+
+### Same eventId again -> 409, ticket unchanged
+POST {{host}}/api/ticket-events
+Content-Type: application/json
+
+{
+  "eventId": "evt-1002",
+  "ticketId": "T-501",
+  "type": "StatusChanged",
+  "status": "Resolved"
+}
+
+### Get the ticket
+GET {{host}}/api/tickets/T-501
 Accept: application/json
-
-###
